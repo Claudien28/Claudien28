@@ -1,16 +1,22 @@
-## Hi there 👋
+### Salut, moi c'est Claude Bitenga 👋
 
-<!--
-**Claudien28/Claudien28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en ingénierie et passionné par la technologie, je conçois des solutions alliant développement logiciel, électronique et systèmes embarqués.
 
-Here are some ideas to get you started:
+- 🔭 **En ce moment :** Je développe des projets web/mobile et des prototypes IoT.
+- 🌱 **En apprentissage :** Architecture logicielle, systèmes embarqués (ESP32/Arduino) et automatisation.
+- 💡 **Centres d'intérêt :** Génie mécanique, électronique, développement web et innovation technologique.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technologies & Outils
+
+* **Langages :** C++, Python, HTML, CSS, JavaScript
+* **Matériel & IoT :** Arduino, ESP32, Capteurs & Microcontrôleurs
+* **Outils :** Git, GitHub, VS Code, Autodesk Fusion 360
+
+---
+
+### 📫 Me contacter
+
+* **GitHub :** [@Claudien28](https://github.com/Claudien28)
+* **LinkedIn :** *(https://www.linkedin.com/in/claudien-bitenga-3883a32a5?utm_source=share_via&utm_content=profile&utm_medium=member_android)*
