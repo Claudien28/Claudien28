@@ -1,6 +1,6 @@
 ### Salut, moi c'est Claudien Bitenga 👋
 
-Étudiant en ingénierie et passionné par la technologie, je conçois des solutions alliant développement logiciel, électronique et systèmes embarqués.
+Étudiant en ingénierie à la faculté Polytechnique et passionné par la technologie, je conçois des solutions alliant développement logiciel, électronique et systèmes embarqués.
 
 - 🔭 **En ce moment :** Je développe des projets web/mobile et des prototypes IoT.
 - 🌱 **En apprentissage :** Architecture logicielle, systèmes embarqués (ESP32/Arduino) et automatisation.
