@@ -1,4 +1,4 @@
-### Salut, moi c'est Claude Bitenga 👋
+### Salut, moi c'est Claudien Bitenga 👋
 
 Étudiant en ingénierie et passionné par la technologie, je conçois des solutions alliant développement logiciel, électronique et systèmes embarqués.
 
@@ -19,4 +19,4 @@
 ### 📫 Me contacter
 
 * **GitHub :** [@Claudien28](https://github.com/Claudien28)
-* **LinkedIn :** *(https://www.linkedin.com/in/claudien-bitenga-3883a32a5?utm_source=share_via&utm_content=profile&utm_medium=member_android)*
+* **LinkedIn :** *(https://www.linkedin.com/in/claudien-bitenga)*
